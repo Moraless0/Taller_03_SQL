@@ -29,17 +29,6 @@ Las principales relaciones del modelo son:
 - Una **visita** puede tener uno o varios **tratamientos**.
 - Un **tratamiento** pertenece a una sola **visita**.
 
-## Archivos del proyecto
-
-| Archivo | Descripción |
-|---|---|
-| `estructura.sql` | Crea la base de datos `veterinaria_m` y las cinco tablas con sus llaves primarias, foráneas y restricciones. |
-| `datos.sql` | Inserta los datos de prueba: 5 dueños, 10 mascotas, 5 servicios, 10 visitas y 5 tratamientos. |
-| `consultas.sql` | Contiene 18 consultas que cubren funciones de agregación, funciones de texto, alias, subconsultas, JOIN, GROUP BY, etc. |
-| `diagrama-er.drawio` | Diagrama UML E-R editable en Draw.io. |
-| `diagrama-er.mwb` | Diagrama UML E-R editable en MySQL Workbench. |
-| `diagrama-er.png` | Imagen del diagrama para visualizarlo directamente. |
-| `diagrama-er.puml` | Versión en PlantUML del diagrama. |
 
 ## Consultas
 
@@ -59,9 +48,7 @@ No es necesario copiar las 15 consultas en este documento; están listas para ej
 
 A continuación se puede ver el diagrama UML E-R del proyecto:
 
-![Diagrama UML E-R](./diagrama-er.png)
-
-Si quieres editarlo, puedes abrir `diagrama-er.drawio` en Draw.io o `diagrama-er.mwb` en MySQL Workbench.
+![Diagrama UML E-R](./Diagrama_Veterinaria.png)
 
 ## Datos de prueba
 
@@ -73,18 +60,7 @@ El archivo `datos.sql` incluye datos de prueba con las cantidades solicitadas:
 - 10 visitas
 - 5 tratamientos
 
-## Cómo utilizar el proyecto
 
-Asegúrate de tener MySQL instalado y corriendo. Desde la terminal, ubícate en la carpeta del repositorio y ejecuta los archivos en este orden:
+## Autor
 
-```bash
-mysql -u usuario -p < estructura.sql
-mysql -u usuario -p < datos.sql
-mysql -u usuario -p < consultas.sql
-```
-
-El primer comando crea la base de datos y las tablas, el segundo inserta los datos y el tercero ejecuta las consultas.
-
-## Objetivo
-
-Este ejercicio sirve para practicar el diseño de bases de datos, la creación de tablas con relaciones y llaves foráneas, y la escritura de consultas en SQL. Al final se consigue una base de datos funcional que permite gestionar la información básica de una veterinaria.
+Henry Morales
